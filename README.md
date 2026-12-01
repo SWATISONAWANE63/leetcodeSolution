@@ -45,6 +45,7 @@ this repository create for leetcode questions
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
@@ -61,5 +62,30 @@ this repository create for leetcode questions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3360-stone-removal-game/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
