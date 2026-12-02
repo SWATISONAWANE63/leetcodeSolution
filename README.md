@@ -23,6 +23,7 @@ this repository create for leetcode questions
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3360-stone-removal-game/) | Easy |
 ## Array
@@ -63,6 +64,7 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+| [1688-count-of-matches-in-tournament](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [3360-stone-removal-game](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3360-stone-removal-game/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
