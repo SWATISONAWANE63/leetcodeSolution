@@ -7,6 +7,7 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -16,6 +17,7 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +67,7 @@ this repository create for leetcode questions
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3360-stone-removal-game/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
