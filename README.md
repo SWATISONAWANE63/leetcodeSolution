@@ -9,6 +9,7 @@ this repository create for leetcode questions
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,4 +114,8 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
