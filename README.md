@@ -32,6 +32,7 @@ this repository create for leetcode questions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Dynamic Programming
@@ -118,4 +119,8 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
