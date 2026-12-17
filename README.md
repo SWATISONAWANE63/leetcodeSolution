@@ -35,6 +35,7 @@ this repository create for leetcode questions
 | [2256-minimum-average-difference](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -125,4 +126,8 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->
