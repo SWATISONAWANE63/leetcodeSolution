@@ -8,6 +8,7 @@ this repository create for leetcode questions
 | ------- | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
@@ -32,6 +33,7 @@ this repository create for leetcode questions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -121,6 +123,7 @@ this repository create for leetcode questions
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
