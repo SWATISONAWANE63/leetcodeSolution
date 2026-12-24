@@ -76,6 +76,7 @@ this repository create for leetcode questions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/0319-bulb-switcher/) | Medium |
 | [1201-ugly-number-iii](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -141,4 +142,8 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
