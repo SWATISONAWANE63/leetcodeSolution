@@ -146,4 +146,8 @@ this repository create for leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/0319-bulb-switcher/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0182-duplicate-emails](https://github.com/SWATISONAWANE63/leetcodeSolution/tree/main/0182-duplicate-emails/) | Easy |
 <!---LeetCode Topics End-->
